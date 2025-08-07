@@ -27,7 +27,8 @@ These thoughts are written from the perspective of someone who develops tools re
 * Target path and starting offset (if aligned).
   * Path must be represented using oriented nodes with integer identifiers.
 * Alignment score and mapping quality (both optional).
-* Pair information.
+* Quality string (optional).
+* Pair information (optional).
   * Name of the pair.
   * Binary flags: is this read properly paired and is the other fragment next or previous.
   * We may want to extend this to support multiple fragments.
