@@ -21,9 +21,9 @@ These thoughts are written from the perspective of someone who develops tools re
   * A read may share the name with its pair.
   * We may want to add some annotations to disambiguate multi-mapped reads.
 * Edit script.
-  * Operations: softclip(sequence), match(length), mismatch(sequence), insertion(sequence), deletion(length).
+  * Operations: unaligned(sequence), match(length), mismatch(sequence), insertion(sequence), deletion(length).
   * Do we need other operations?
-  * Unaligned sequences are represented as a single softclip.
+  * Softclips are represented using unaligned sequence.
 * Target path and starting offset (if aligned).
   * Path must be represented using oriented nodes with integer identifiers.
 * Alignment score and mapping quality (both optional).
