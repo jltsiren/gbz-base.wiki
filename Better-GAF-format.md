@@ -15,6 +15,13 @@ Text-based [GAF format](https://github.com/lh3/gfatools/blob/master/doc/rGFA.md)
 
 These thoughts are written from the perspective of someone who develops tools reading, writing, and storing sequence-to-graph alignments but does not actually use such tools. First, there needs to be some sample-level / file-level metadata stored in the header. But that is something people using the tools are more qualified to talk about. Each alignment record should have a limited number of mandatory non-redundant fields. Mandatory information should be sufficient for reconstructing the sequence.
 
+### Header information
+
+* Reference graph(s).
+  * Name and/or unique identifier (hash?) of the graph the reads were aligned to.
+  * Also mention any parent graphs that are compatible with the alignment.
+  * For example, frequency-filtered and personalized graphs are subgraphs of the clipped (default) Minigraph–Cactus graph.
+
 ### Core fields
 
 * Query sequence name.
