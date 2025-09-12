@@ -25,8 +25,7 @@ These thoughts are written from the perspective of someone who develops tools re
 ### Core fields
 
 * Query sequence name.
-  * A read may share the name with its pair.
-  * We may want to add some annotations to disambiguate multi-mapped reads.
+  * With something to disambiguate if the read shares the name with its pair?
 * Target path and starting offset (if aligned).
   * Path must be represented using oriented nodes with integer identifiers.
 * Edit script.
@@ -39,3 +38,9 @@ These thoughts are written from the perspective of someone who develops tools re
   * Name of the pair.
   * Binary flags: is this read properly paired and is the other fragment next or previous.
   * We may want to extend this to support multiple fragments.
+
+### Optional fields
+
+* Fragment index for clipped alignments.
+  * Intended use case: the alignment was clipped, because the current subgraph does not contain the entire target path.
+* Alignment index for multi-mapped reads.
