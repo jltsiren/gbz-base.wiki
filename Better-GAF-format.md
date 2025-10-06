@@ -49,9 +49,21 @@ These thoughts are written from the perspective of someone who develops tools re
 
 We could also define a vg flavor of GAF that fixes the above issues.
 
-* Target path must be specified using oriented nodes with integer identifiers.
-* A difference string must be present, even for unaligned reads.
-* The entire query sequence must be marked as aligned.
-* Unaligned sequence (unaligned reads, softclips, etc.) are represented as insertions.
+### Header lines
 
-We can define SAM-style header lines starting with character `@`.
+We can start header lines with character `@`, as we are unlikely to see it in read names due to SAM specification.
+
+### General requirements
+
+* Target path must be specified using oriented nodes with integer identifiers or be absent (`*`).
+* A difference string must be present.
+
+### Full alignments and unaligned reads
+
+* The difference string must cover the entire query sequence.
+* Query start must be 0 and query end must be equal to query sequence length.
+* Unaligned sequence is represented as insertions.
+
+### Partial alignments
+
+* Fragment index (starting from 1) may be stored as optional field `fi:i`.
