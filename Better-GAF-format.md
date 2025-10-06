@@ -44,3 +44,14 @@ These thoughts are written from the perspective of someone who develops tools re
 * Fragment index for clipped alignments.
   * Intended use case: the alignment was clipped, because the current subgraph does not contain the entire target path.
 * Alignment index for multi-mapped reads.
+
+## Continue using GAF?
+
+We could also define a vg flavor of GAF that fixes the above issues.
+
+* Target path must be specified using oriented nodes with integer identifiers.
+* A difference string must be present, even for unaligned reads.
+* The entire query sequence must be marked as aligned.
+* Unaligned sequence (unaligned reads, softclips, etc.) are represented as insertions.
+
+It is unclear if we can define header lines. Check SAM specification to see which characters are allowed in read names.
