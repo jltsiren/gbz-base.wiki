@@ -55,7 +55,8 @@ We can start header lines with character `@`, as we are unlikely to see it in re
 
 ### General requirements
 
-* Target path must be specified using oriented nodes with integer identifiers or be absent (`*`).
+* Target path must be specified using oriented nodes with positive integer identifiers or be absent (`*`).
+  * Node identifier `0` cannot be used, as it is reserved for technical purposes.
 * A difference string must be present.
 
 ### Full alignments and unaligned reads
