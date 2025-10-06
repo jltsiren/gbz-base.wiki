@@ -54,4 +54,4 @@ We could also define a vg flavor of GAF that fixes the above issues.
 * The entire query sequence must be marked as aligned.
 * Unaligned sequence (unaligned reads, softclips, etc.) are represented as insertions.
 
-It is unclear if we can define header lines. Check SAM specification to see which characters are allowed in read names.
+We can define SAM-style header lines starting with character `@`.
