@@ -47,7 +47,7 @@ These thoughts are written from the perspective of someone who develops tools re
 
 ## Continue using GAF?
 
-We could also define a vg flavor of GAF that fixes the above issues.
+We could also commit to using a special [vg flavor of GAF](https://github.com/jltsiren/gbz-base/blob/main/GAF.md).
 
 ### Header lines
 
